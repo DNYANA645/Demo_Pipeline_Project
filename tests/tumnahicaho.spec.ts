@@ -1,0 +1,1 @@
+console.log("Kya karu hae kuch kuch hota he ")
